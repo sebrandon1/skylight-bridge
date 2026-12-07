@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/sebrandon1/go-skylight v0.0.23
-	github.com/sebrandon1/go-toolbox v0.1.3
+	github.com/sebrandon1/go-toolbox v0.1.4
 )
 
 require (
